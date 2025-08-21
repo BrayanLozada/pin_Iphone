@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desbloqueo PIN iPhone</title>
+    <!-- Se enlaza el archivo CSS externo -->
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <div class="iphone-container">
+      <!-- Pantalla bloqueada -->
+      <div class="screen" id="pantallaBloqueo">
+        <div class="notch"></div>
+
+        <!-- Barra superior (hora, batería, wifi) -->
+        <div class="status-bar">
+          <span class="time" id="horaActual">9:41</span>
+          <div class="battery-wifi">
+            <span>📶</span>
+            <span>🔋</span>
+          </div>
+        </div>
+
+        <!-- Contenido principal de la pantalla de bloqueo -->
+        <div class="main-content">
+          <div class="lock-icon">🔒</div>
+          <div class="unlock-text">Introduce el código</div>
+
+          <!-- Dots del PIN -->
+          <div class="pin-display">
+            <div class="pin-dot" id="dot1"></div>
+            <div class="pin-dot" id="dot2"></div>
+            <div class="pin-dot" id="dot3"></div>
+            <div class="pin-dot" id="dot4"></div>
+            <!-- <div class="pin-dot" id="dot5"></div> -->
+          </div>
+
+          <!-- Teclado numérico -->
+          <div class="keypad">
+            <div class="key" data-numero="1">1</div>
+            <div class="key" data-numero="2">
+              2
+              <div style="font-size: 12px; margin-top: -5px">ABC</div>
+            </div>
+            <div class="key" data-numero="3">
+              3
+              <div style="font-size: 12px; margin-top: -5px">DEF</div>
+            </div>
+            <div class="key" data-numero="4">
+              4
+              <div style="font-size: 12px; margin-top: -5px">GHI</div>
+            </div>
+            <div class="key" data-numero="5">
+              5
+              <div style="font-size: 12px; margin-top: -5px">JKL</div>
+            </div>
+            <div class="key" data-numero="6">
+              6
+              <div style="font-size: 12px; margin-top: -5px">MNO</div>
+            </div>
+            <div class="key" data-numero="7">
+              7
+              <div style="font-size: 12px; margin-top: -5px">PQRS</div>
+            </div>
+            <div class="key" data-numero="8">
+              8
+              <div style="font-size: 12px; margin-top: -5px">TUV</div>
+            </div>
+            <div class="key" data-numero="9">
+              9
+              <div style="font-size: 12px; margin-top: -5px">WXYZ</div>
+            </div>
+            <div class="key" data-numero="#">#</div>
+            <div class="key" data-numero="0">0</div>
+            <div class="key delete" id="teclaBorrar">⌫</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pantalla desbloqueada -->
+      <div class="screen unlocked-screen" id="pantallaDesbloqueada">
+        <div class="notch"></div>
+
+        <div class="status-bar">
+          <span class="time" id="horaActual2"></span>
+          <div class="battery-wifi">
+            <span>📶</span>
+            <span>🔋</span>
+          </div>
+        </div>
+
+        <div class="main-content">
+          <div class="unlock-icon">🔓</div>
+          <div class="unlock-message">¡Desbloqueado!</div>
+          <div class="welcome-text">Bienvenido</div>
+          <div>Ejemplo de agente de reflejo simple</div>
+
+          <button class="lock-button" id="botonBloquear">
+            🔒 Bloquear dispositivo
+          </button>
+        </div>
+      </div>
+
+      <!-- Mensajes flotantes -->
+      <div class="message" id="mensaje"></div>
+    </div>
+
+    <!-- Archivo JavaScript externo -->
+    <script src="script.js"></script>
+  </body>
+</html>
